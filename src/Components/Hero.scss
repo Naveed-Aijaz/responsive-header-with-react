@@ -1,0 +1,148 @@
+ .hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 40px;
+  min-height: 90vh;
+
+  background: radial-gradient(circle at top, #1e293b, #0b1220);
+  color: white;
+  gap: 40px;
+
+  flex-wrap: wrap;
+}
+
+/* LEFT */
+.hero-content {
+  flex: 1;
+  min-width: 240px;   /* 🔥 important for 250px support */
+  max-width: 520px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.primary,
+.secondary {
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* RIGHT IMAGE */
+.hero-image {
+  flex: 1;
+  min-width: 240px;  /* 🔥 important */
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.img1 {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.img2 {
+  width: 150px;
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  border-radius: 12px;
+  border: 3px solid #0b1220;
+}
+
+/* 📱 TABLET */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 50px 25px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .img2 {
+    width: 130px;
+  }
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .buttons,
+  .cards {
+    justify-content: center;
+  }
+
+  .img2 {
+    display: none;
+  }
+}
+
+ 
+@media (max-width: 320px) {
+  .hero {
+    padding: 25px 10px;
+  }
+
+  .hero h1 {
+    font-size: 22px;   /* 🔥 important */
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  .primary,
+  .secondary {
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .card {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+
+  .hero-image img {
+    max-width: 100%;
+  }
+}
